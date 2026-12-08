@@ -13,7 +13,7 @@ I'm an Information Technology student at Universitas Muhammadiyah Yogyakarta.
 <br clear="right" />Languages and tools
 <p align="left">
   <a href="https://skillicons.dev">
-    <img src="https://skillicons.dev/icons?i=cpp,python,js,html,css,kotlin,nodejs,express,postgres,arch,linux&perline=7" alt="Languages and tools" />
+    <img src="https://skillicons.dev/icons?i=cpp,python,js,html,css,kotlin,rust,nodejs,express,postgres,arch,linux&perline=7" alt="Languages and tools" />
   </a>
 </p>
 
